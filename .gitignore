@@ -1,0 +1,4 @@
+*.apk
+*.win
+converter/utmt/
+converter/output/
